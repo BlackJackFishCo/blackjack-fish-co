@@ -263,6 +263,17 @@ section{padding:6rem 0}
 .social-link:hover{border-color:var(--gold);color:var(--gold)}
 .social-link svg{width:18px;height:18px;fill:currentColor}
 
+/* FAQ */
+.faq{background:#0a0c0b}
+.faq-list{max-width:800px;margin-top:3rem}
+.faq-item{border-bottom:1px solid rgba(255,255,255,0.08)}
+.faq-item summary{list-style:none;cursor:pointer;padding:1.4rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:0.02em;font-size:1.1rem;color:var(--white)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:'+';color:var(--gold);font-size:1.6rem;font-weight:300;flex-shrink:0;transition:transform 0.2s}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item summary:hover{color:var(--gold)}
+.faq-item p{color:var(--sand);line-height:1.8;padding:0 0 1.4rem;max-width:680px}
+
 /* FOOTER */
 footer{background:#050505;border-top:1px solid rgba(58,184,168,0.15);padding:3rem 0 2rem}
 .footer-inner{max-width:1200px;margin:0 auto;padding:0 2.5rem;display:flex;flex-direction:column;align-items:center;gap:1.5rem;text-align:center}
@@ -404,6 +415,7 @@ footer{background:#050505;border-top:1px solid rgba(58,184,168,0.15);padding:3re
     <li><a href="#species">Targets</a></li>
     
     <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#faq">FAQ</a></li>
     <li class="cta-link"><a href="mailto:jstelmacki@gmail.com">Book Now</a></li>
   </ul>
   <div class="nav-social">
@@ -422,7 +434,7 @@ footer{background:#050505;border-top:1px solid rgba(58,184,168,0.15);padding:3re
   <a href="#about" onclick="toggleMenu()" style="color:var(--white);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:2rem;letter-spacing:0.1em;text-transform:uppercase">The Captain</a>
   <a href="#charters" onclick="toggleMenu()" style="color:var(--white);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:2rem;letter-spacing:0.1em;text-transform:uppercase">Guided Trips</a>
   <a href="#species" onclick="toggleMenu()" style="color:var(--white);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:2rem;letter-spacing:0.1em;text-transform:uppercase">Targets</a>
-  
+  <a href="#faq" onclick="toggleMenu()" style="color:var(--white);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:2rem;letter-spacing:0.1em;text-transform:uppercase">FAQ</a>
   <a href="mailto:jstelmacki@gmail.com" onclick="toggleMenu()" style="color:var(--gold);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:2rem;letter-spacing:0.1em;text-transform:uppercase">Book Now</a>
 </div>
 
@@ -736,7 +748,111 @@ footer{background:#050505;border-top:1px solid rgba(58,184,168,0.15);padding:3re
 }
 </style>
 
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Questions</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="faq-list reveal">
+      <details class="faq-item">
+        <summary>How much does a guided fishing trip (charter) cost in Stuart, FL?</summary>
+        <p>A 4-hour backcountry and nearshore trip starts at $650 for two anglers, and a full 6-hour day is $850 for two anglers. Every trip includes tackle, bait, and your Florida fishing license — just show up ready to fish. Text 561-859-7165 for exact availability and pricing.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What fish can you catch inshore near Stuart, FL?</summary>
+        <p>The Treasure Coast is known for incredible light tackle action. On a typical trip with Captain Jason you can target Snook, Redfish, Speckled Trout, Permit, Jack Crevalle, and Tarpon across the Indian River Lagoon, St. Lucie River, and nearshore wrecks and reefs.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do I need my own fishing license?</summary>
+        <p>No — every guided trip with BlackJack Fish Co. includes your Florida fishing license, along with all tackle and bait. You just need to show up ready to fish.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is this a good fishing trip for beginners or kids?</summary>
+        <p>Yes. Captain Jason tailors every trip to the group, whether it's your first time holding a spinning rod or you're an experienced angler chasing a personal best. It's a hands-on experience designed to teach you the local waters along the way.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you keep the fish you catch?</summary>
+        <p>No — BlackJack Fish Co. practices 100% catch-and-release on every trip. If you're looking to fill a cooler, we're not the right boat for you.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What areas do you fish out of Stuart, FL?</summary>
+        <p>We're based in Stuart, Florida at the heart of the Treasure Coast, and depending on the bite we can launch anywhere from Sebastian down to the St. Lucie Inlet, fishing the Indian River Lagoon, St. Lucie River, and nearshore structure along the way.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How far in advance should I book a trip with Captain Jason?</summary>
+        <p>Tides, weather, and the bite all factor into trip planning, so we recommend reaching out as early as you can — especially during peak season — by texting 561-859-7165. Last-minute trips are sometimes available too, so it never hurts to ask.</p>
+      </details>
+    </div>
+  </div>
+</section>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does a guided fishing trip (charter) cost in Stuart, FL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 4-hour backcountry and nearshore trip starts at $650 for two anglers, and a full 6-hour day is $850 for two anglers. Every trip includes tackle, bait, and your Florida fishing license."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What fish can you catch inshore near Stuart, FL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On a typical trip you can target Snook, Redfish, Speckled Trout, Permit, Jack Crevalle, and Tarpon across the Indian River Lagoon, St. Lucie River, and nearshore wrecks and reefs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need my own fishing license?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — every guided trip with BlackJack Fish Co. includes your Florida fishing license, along with all tackle and bait."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this a good fishing trip for beginners or kids?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Captain Jason tailors every trip to the group, whether it's your first time holding a spinning rod or you're an experienced angler chasing a personal best."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you keep the fish you catch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — BlackJack Fish Co. practices 100% catch-and-release on every trip."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What areas do you fish out of Stuart, FL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depending on the bite, trips can launch anywhere from Sebastian down to the St. Lucie Inlet, fishing the Indian River Lagoon, St. Lucie River, and nearshore structure along the way."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far in advance should I book a trip with Captain Jason?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We recommend reaching out as early as possible, especially during peak season, by texting 561-859-7165. Last-minute trips may also be available depending on tides and weather."
+      }
+    }
+  ]
+}
+</script>
 
 <!-- FOOTER -->
 <footer>
@@ -746,7 +862,7 @@ footer{background:#050505;border-top:1px solid rgba(58,184,168,0.15);padding:3re
       <li><a href="#about">The Captain</a></li>
       <li><a href="#charters">Guided Trips</a></li>
       <li><a href="#species">Targets</a></li>
-      
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="mailto:jstelmacki@gmail.com">Book Now</a></li>
       <li><a href="https://www.instagram.com/blackjackfishco" target="_blank">Instagram</a></li>
     </ul>
